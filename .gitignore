@@ -1,0 +1,26 @@
+# Environment Variables & Secrets
+.env
+credentials.json
+token.json
+
+# Databases
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env/
+
+# IDEs & System Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Project-specific ignores
+.agents/
+.gemini/

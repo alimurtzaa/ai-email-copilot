@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pydantic
+pydantic-settings
+openai
+twilio
+retell-sdk
+sqlalchemy
+aiosqlite
+python-dotenv
+httpx
+google-api-python-client
+google-auth-oauthlib
+google-auth-httplib2
